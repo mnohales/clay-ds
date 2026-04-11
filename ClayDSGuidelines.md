@@ -36,8 +36,8 @@ El sistema tiene tres modos. Todos son independientes — sin herencia entre ell
 - `light` — tema claro con marca. Fondo blanco, marca en elementos interactivos.
 - `dark` — tema oscuro con marca. Fondo coolgray-90, capas en coolgray, marca en acentos.
 
-Celda vacía en el Sheets = token no existe en ese modo.
-Scheme siempre tiene valores — nunca celdas vacías. Los tokens de brand y support usan coolgray neutro en scheme.
+Ausencia de valor en `tokens.json` = token no existe en ese modo.
+Scheme siempre tiene valores — nunca vacíos. Los tokens de brand y support usan coolgray neutro en scheme.
 
 Los modos se activan con el atributo `data-mode` en HTML:
 ```html
@@ -102,7 +102,7 @@ Los tokens de `font-size` tienen dos valores `clamp()` — uno para cada layout.
 
 ## Google Sheets — estructura de pestañas
 
-Fuente de verdad para todos los tokens. Cada pestaña se exporta como CSV independiente para generar el CSS del proyecto.
+Herramienta de exploración y decisión visual. **No es la fuente de verdad técnica.** Se usa para razonar sobre valores y combinaciones; las decisiones se trasladan manualmente a `tokens.json`.
 
 **Regla de estructura:** `category` siempre en columna A. `notes` siempre en la última columna. Las columnas intermedias son propias de cada pestaña.
 
@@ -391,9 +391,9 @@ Escala de pasos por modificador — simetría especular light/dark:
 
 ### Semánticos de color
 
-Fuente de verdad: pestaña `semantics / color` en Google Sheets.
-Todas las categorías conviven en una única pestaña diferenciadas por la columna `category`.
-Celda vacía = token no existe en ese modo. Scheme siempre tiene valor.
+Fuente de verdad técnica: `tokens.json` → `semantics.color`. Google Sheets se usa como apoyo visual para explorar y decidir valores.
+Todas las categorías conviven en una misma estructura diferenciadas por la clave `category`.
+Ausencia de valor = token no existe en ese modo. Scheme siempre tiene valor.
 Columna `wcag`: AA, AAA, exempt (decorativo o disabled), — (no aplica: backgrounds, overlays).
 
 #### Border
@@ -586,7 +586,7 @@ Estados: hover, active, selected en todos los layers.
 
 ### Primitivos de font
 
-Fuente de verdad: pestaña `primitives / font` en Google Sheets.
+Fuente de verdad técnica: `tokens.json` → `primitives.font`. Google Sheets se usa como apoyo visual para explorar y decidir valores.
 
 **Font family**
 
@@ -731,7 +731,7 @@ Los tokens cambian de valor en cada breakpoint vía media queries — un solo to
 
 ## Layout (semánticos)
 
-Tokens de layout por tipo y breakpoint. Fuente de verdad: pestaña `semantics / layout` en Google Sheets.
+Tokens de layout por tipo y breakpoint. Fuente de verdad técnica: `tokens.json` → `semantics.layout`. Google Sheets se usa como apoyo visual para explorar y decidir valores.
 El valor de `tablet` es igual al de `mobile`. `clay-layout-fixed-max-width` solo aplica en viewports mayores que el máximo — mobile y tablet quedan vacíos.
 El sidebar no tiene token propio — se documenta como patrón de layout que consume columnas del grid.
 
@@ -818,7 +818,11 @@ Definidos en `tokens.json` → `semantics.layout` y generados en `src/tokens/sem
 
 ### Flujo de actualización
 
-Cuando se actualicen tokens en Google Sheets → exportar CSV → generar CSS con Claude → reemplazar archivos en `src/tokens/` → el Playground refleja los cambios automáticamente al recargar.
+1. Editar valores en `tokens.json` (fuente de verdad técnica).
+2. Ejecutar `npm run build:tokens` — regenera todos los archivos CSS en `src/tokens/`.
+3. El Playground React en `http://localhost:5173/pg` refleja los cambios al recargar.
+
+Google Sheets puede usarse para explorar y decidir valores, pero los cambios deben trasladarse manualmente a `tokens.json` para tener efecto.
 
 ---
 
