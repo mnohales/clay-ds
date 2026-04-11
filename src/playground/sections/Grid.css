@@ -1,0 +1,169 @@
+.section-title {
+  font-size: 22px;
+  font-weight: 600;
+  color: var(--clay-color-text-primary);
+  margin-bottom: 4px;
+  letter-spacing: -0.02em;
+}
+.section-desc { font-size: 13px; color: var(--clay-color-text-secondary); margin-bottom: 28px; }
+
+.block-label {
+  font-size: 11px;
+  font-weight: 600;
+  color: var(--clay-color-text-secondary);
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  margin-bottom: 12px;
+  padding-bottom: 8px;
+  border-bottom: 1px solid var(--clay-color-border-subtle);
+}
+
+/* ── Grid preview ── */
+.grid-preview-wrap { margin-bottom: 40px; }
+
+.grid-indicator {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  flex-wrap: wrap;
+  padding: 10px 14px;
+  background: var(--clay-color-layer-02);
+  border: 1px solid var(--clay-color-border-subtle);
+  border-bottom: none;
+  border-radius: 6px 6px 0 0;
+  font-size: 12px;
+}
+.grid-indicator-bp {
+  font-family: var(--clay-font-family-mono);
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--clay-color-text-primary);
+  background: var(--clay-color-background-brand);
+  color: var(--clay-color-text-on-color);
+  padding: 2px 8px;
+  border-radius: 3px;
+}
+.grid-indicator-stat {
+  font-family: var(--clay-font-family-mono);
+  font-size: 11px;
+  color: var(--clay-color-text-secondary);
+}
+.grid-indicator-stat strong {
+  color: var(--clay-color-text-primary);
+  font-weight: 600;
+}
+
+.grid-indicator-layout {
+  font-family: var(--clay-font-family-mono);
+  font-size: 11px;
+  font-weight: 600;
+  padding: 2px 8px;
+  border-radius: 3px;
+  border: 1px solid;
+}
+.grid-indicator-layout--fixed {
+  background: var(--clay-color-layer-02);
+  color: var(--clay-color-text-secondary);
+  border-color: var(--clay-color-border);
+}
+.grid-indicator-layout--fluid {
+  background: var(--clay-color-support-info-subtle);
+  color: var(--clay-color-text-info);
+  border-color: var(--clay-color-border-info);
+}
+
+.grid-canvas {
+  border: 1px solid var(--clay-color-border-subtle);
+  border-radius: 0 0 6px 6px;
+  background: var(--clay-color-layer-01);
+  overflow: hidden;
+}
+.grid-container {
+  /* margins and max-width applied via inline style */
+}
+.grid-cols-inner {
+  display: grid;
+}
+.grid-col-block {
+  height: 48px;
+  background: var(--clay-color-background-brand);
+  opacity: 0.25;
+  border-radius: 2px;
+}
+
+/* ── Breakpoints table ── */
+.bp-table-wrap { margin-bottom: 40px; }
+.bp-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 12px;
+}
+.bp-table th {
+  text-align: left;
+  font-size: 10px;
+  font-weight: 600;
+  color: var(--clay-color-text-secondary);
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  padding: 6px 10px;
+  border-bottom: 1px solid var(--clay-color-border);
+  background: var(--clay-color-layer-02);
+}
+.bp-table td {
+  padding: 8px 10px;
+  border-bottom: 1px solid var(--clay-color-border-subtle);
+  color: var(--clay-color-text-secondary);
+  vertical-align: middle;
+}
+.bp-table tr:last-child td { border-bottom: none; }
+.bp-table td:first-child {
+  font-family: var(--clay-font-family-mono);
+  font-size: 11px;
+  color: var(--clay-color-text-primary);
+  font-weight: 600;
+}
+.bp-table tr.bp-active td { background: var(--clay-color-layer-01); }
+.bp-active-dot {
+  display: inline-block;
+  width: 6px; height: 6px;
+  border-radius: 50%;
+  background: var(--clay-color-background-brand);
+  margin-right: 6px;
+  vertical-align: middle;
+}
+
+/* ── Layout tokens table ── */
+.layout-table-wrap { margin-bottom: 16px; }
+.layout-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 12px;
+}
+.layout-table th {
+  text-align: left;
+  font-size: 10px;
+  font-weight: 600;
+  color: var(--clay-color-text-secondary);
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  padding: 6px 10px;
+  border-bottom: 1px solid var(--clay-color-border);
+  background: var(--clay-color-layer-02);
+  white-space: nowrap;
+}
+.layout-table td {
+  padding: 8px 10px;
+  border-bottom: 1px solid var(--clay-color-border-subtle);
+  color: var(--clay-color-text-secondary);
+  vertical-align: middle;
+}
+.layout-table tr:last-child td { border-bottom: none; }
+.layout-table td:first-child {
+  font-family: var(--clay-font-family-mono);
+  font-size: 10px;
+  color: var(--clay-color-text-primary);
+}
+.layout-pending {
+  font-family: var(--clay-font-family-mono);
+  color: var(--clay-color-text-tertiary);
+}

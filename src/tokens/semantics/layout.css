@@ -1,3 +1,34 @@
-/* Clay DS — Semantic layout tokens */
-/* Values pending definition in Token Playground. */
-/* Tokens: --clay-layout-fluid-margin, --clay-layout-fixed-margin, --clay-layout-fixed-max-width */
+:root {
+  --clay-layout-fluid-margin: var(--clay-spacing-04);
+  --clay-layout-fixed-margin: var(--clay-spacing-04);
+}
+
+@media (min-width: 600px) {
+  :root {
+    --clay-layout-fluid-margin: var(--clay-spacing-04);
+    --clay-layout-fixed-margin: var(--clay-spacing-04);
+  }
+}
+
+@media (min-width: 1194px) {
+  :root {
+    --clay-layout-fluid-margin: var(--clay-spacing-05);
+    --clay-layout-fixed-margin: var(--clay-spacing-05);
+  }
+}
+
+@media (min-width: 1440px) {
+  :root {
+    --clay-layout-fluid-margin: var(--clay-spacing-05);
+    --clay-layout-fixed-margin: auto;
+    --clay-layout-fixed-max-width: 1392px;
+  }
+}
+
+@media (min-width: 2560px) {
+  :root {
+    --clay-layout-fluid-margin: var(--clay-spacing-06);
+    --clay-layout-fixed-margin: auto;
+    --clay-layout-fixed-max-width: 1392px;
+  }
+}

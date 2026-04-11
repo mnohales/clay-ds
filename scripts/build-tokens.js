@@ -267,6 +267,13 @@ function buildSemanticsFont() {
 
 // ─── semantics/layout.css ─────────────────────────────────────────────────────
 
+function resolveLayoutRef(val) {
+  if (val === null || val === undefined) return null;
+  // Token reference: clay-spacing-XX, clay-grid-XX, etc. → var(--clay-XX)
+  if (val.startsWith('clay-')) return `var(--${val})`;
+  return val; // raw value (auto, 1392px, etc.)
+}
+
 function buildSemanticsLayout() {
   const layout = tokens.semantics.layout;
   const BP_MIN = {
@@ -298,17 +305,19 @@ function buildSemanticsLayout() {
     const bps  = Object.entries(bpMap);
 
     // mobile (default)
-    if (bps[0][1] !== null) defaultLines.push(`  ${prop}: ${bps[0][1]};`);
+    const mobileVal = resolveLayoutRef(bps[0][1]);
+    if (mobileVal !== null) defaultLines.push(`  ${prop}: ${mobileVal};`);
 
     // remaining breakpoints
     for (const [bp, val] of bps.slice(1)) {
-      if (val === null) continue;
+      const resolved = resolveLayoutRef(val);
+      if (resolved === null) continue;
       const min = BP_MIN[bp];
       const existing = mediaBlocks.find(b => b.min === min);
       if (existing) {
-        existing.lines.push(`  ${prop}: ${val};`);
+        existing.lines.push(`  ${prop}: ${resolved};`);
       } else {
-        mediaBlocks.push({ min, lines: [`  ${prop}: ${val};`] });
+        mediaBlocks.push({ min, lines: [`  ${prop}: ${resolved};`] });
       }
     }
   }

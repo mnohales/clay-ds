@@ -2,7 +2,9 @@
   "permissions": {
     "allow": [
       "Bash(npm install:*)",
-      "Bash(npm run:*)"
+      "Bash(npm run:*)",
+      "Bash(node -e ':*)",
+      "Bash(node -e \"const t = require\\('./tokens.json'\\); console.log\\(JSON.stringify\\(t.semantics.layout, null, 2\\)\\)\")"
     ]
   }
 }

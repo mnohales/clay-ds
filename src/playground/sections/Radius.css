@@ -1,0 +1,102 @@
+.section-title {
+  font-size: 22px;
+  font-weight: 600;
+  color: var(--clay-color-text-primary);
+  margin-bottom: 4px;
+  letter-spacing: -0.02em;
+}
+.section-desc { font-size: 13px; color: var(--clay-color-text-secondary); margin-bottom: 28px; }
+
+/* ── Token block ── */
+.radius-block {
+  margin-bottom: 36px;
+  padding-bottom: 36px;
+  border-bottom: 1px solid var(--clay-color-border-subtle);
+}
+.radius-block:last-child { border-bottom: none; margin-bottom: 0; }
+
+.radius-block-title {
+  display: flex;
+  align-items: baseline;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+.radius-token-name {
+  font-family: var(--clay-font-family-mono);
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--clay-color-text-primary);
+}
+.radius-token-value {
+  font-family: var(--clay-font-family-mono);
+  font-size: 11px;
+  color: var(--clay-color-text-tertiary);
+}
+
+/* ── Examples row ── */
+.radius-examples {
+  display: flex;
+  align-items: flex-end;
+  gap: 32px;
+  flex-wrap: wrap;
+}
+
+.radius-example {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 8px;
+}
+.radius-example-label {
+  font-size: 10px;
+  font-weight: 600;
+  color: var(--clay-color-text-tertiary);
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+}
+
+/* ── Card demo ── */
+.rd-card {
+  width: 120px;
+  height: 80px;
+  background: var(--clay-color-layer-01);
+  border: 1px solid var(--clay-color-border-subtle);
+}
+
+/* ── Button demo ── */
+.rd-btn {
+  display: inline-flex;
+  align-items: center;
+  padding: 7px 14px;
+  border: 1px solid transparent;
+  font-family: var(--clay-font-family-sans);
+  font-size: 13px;
+  font-weight: 600;
+  cursor: default;
+  background: var(--clay-color-background-brand);
+  color: var(--clay-color-text-on-color);
+  white-space: nowrap;
+}
+
+/* ── Badge demo ── */
+.rd-badge {
+  display: inline-block;
+  padding: 4px 12px;
+  font-size: 12px;
+  font-weight: 600;
+  background: var(--clay-color-background-accent-blue-subtle);
+  color: var(--clay-color-text-secondary);
+  white-space: nowrap;
+}
+
+/* ── Input demo ── */
+.rd-input {
+  width: 160px;
+  padding: 7px 10px;
+  border: 1px solid var(--clay-color-border-input);
+  background: var(--clay-color-background-input);
+  color: var(--clay-color-text-primary);
+  font-family: var(--clay-font-family-sans);
+  font-size: 13px;
+  outline: none;
+}
