@@ -759,7 +759,11 @@ Pendiente de revisar y redefinir. Los tokens actuales referencian semánticos de
 
 ## Token Playground
 
-El Playground React está en `src/playground/` y es accesible en `/pg` via `npm run dev`. El antiguo `playground.html` se conserva en la raíz como referencia.
+> **PLAYGROUND ACTIVO: React en `src/playground/`**
+> Ejecutar `npm run dev` desde la carpeta del proyecto y abrir `http://localhost:5173/pg`.
+> El archivo `playground.html` en la raíz está **obsoleto** — no refleja el estado actual de los tokens ni el sistema de modos. No debe usarse.
+
+El Playground React está en `src/playground/` y es accesible en `http://localhost:5173/pg` ejecutando `npm run dev` desde la carpeta del proyecto. El antiguo `playground.html` se conserva en la raíz únicamente como referencia histórica.
 
 ### Arquitectura
 
