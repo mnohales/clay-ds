@@ -1,1 +1,10 @@
-@import './tokens/tokens.css';
+/* Clay DS — Token imports */
+@import './tokens/primitives/color.css';
+@import './tokens/primitives/font.css';
+@import './tokens/primitives/spacing.css';
+@import './tokens/primitives/radius.css';
+@import './tokens/primitives/border.css';
+@import './tokens/primitives/grid.css';
+@import './tokens/semantics/color.css';
+@import './tokens/semantics/font.css';
+@import './tokens/semantics/layout.css';

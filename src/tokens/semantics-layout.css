@@ -1,0 +1,43 @@
+/* =============================================================================
+   CLAY DS — Semantics / Layout
+   Generado desde: semantics/layout (Google Sheets)
+   Activar con data-layout="fluid" o data-layout="fixed" en <html>.
+   Los tokens cambian de valor en cada breakpoint vía media queries.
+   ============================================================================= */
+
+/* Fluid layout — márgenes crecen con el viewport hasta 2560px */
+[data-layout="fluid"] {
+  --clay-layout-fluid-margin: 16px;
+}
+
+@media (min-width: 1194px) {
+  [data-layout="fluid"] {
+    --clay-layout-fluid-margin: 20px;
+  }
+}
+
+@media (min-width: 1440px) {
+  [data-layout="fluid"] {
+    --clay-layout-fluid-margin: 24px;
+  }
+}
+
+/* Fixed layout — contenedor con max-width de 1440px centrado con márgenes auto */
+[data-layout="fixed"] {
+  --clay-layout-fixed-margin:    16px;
+  --clay-layout-fixed-max-width: none;
+}
+
+@media (min-width: 1194px) {
+  [data-layout="fixed"] {
+    --clay-layout-fixed-margin:    20px;
+    --clay-layout-fixed-max-width: none;
+  }
+}
+
+@media (min-width: 1440px) {
+  [data-layout="fixed"] {
+    --clay-layout-fixed-margin:    auto;
+    --clay-layout-fixed-max-width: 1440px;
+  }
+}

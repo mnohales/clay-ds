@@ -1,0 +1,122 @@
+/* =============================================================================
+   CLAY DS — Primitives / Color
+   Fuente: IBM Color Library (Community)
+   Generado desde: primitives/color (Google Sheets)
+   No usar directamente en componentes — usar tokens semánticos.
+   ============================================================================= */
+
+:root {
+
+  /* Neutral */
+  --clay-palette-neutral-white: oklch(1 0 0);
+  --clay-palette-neutral-black: oklch(0 0 0);
+
+  /* Cool Gray */
+  --clay-palette-coolgray-10: oklch(0.967 0.006 264.5);
+  --clay-palette-coolgray-20: oklch(0.908 0.008 253.9);
+  --clay-palette-coolgray-30: oklch(0.827 0.011 248.0);
+  --clay-palette-coolgray-40: oklch(0.731 0.013 248.0);
+  --clay-palette-coolgray-50: oklch(0.641 0.015 258.4);
+  --clay-palette-coolgray-60: oklch(0.542 0.014 248.1);
+  --clay-palette-coolgray-70: oklch(0.439 0.011 243.0);
+  --clay-palette-coolgray-80: oklch(0.345 0.012 243.2);
+  --clay-palette-coolgray-90: oklch(0.268 0.010 229.3);
+  --clay-palette-coolgray-100: oklch(0.197 0.009 240.4);
+
+  /* Gray */
+  --clay-palette-gray-10: oklch(0.967 0 0);
+  --clay-palette-gray-20: oklch(0.907 0 0);
+  --clay-palette-gray-30: oklch(0.827 0 0);
+  --clay-palette-gray-40: oklch(0.732 0 0);
+  --clay-palette-gray-50: oklch(0.643 0 0);
+  --clay-palette-gray-60: oklch(0.542 0 0);
+  --clay-palette-gray-70: oklch(0.439 0 0);
+  --clay-palette-gray-80: oklch(0.345 0 0);
+  --clay-palette-gray-90: oklch(0.269 0 0);
+  --clay-palette-gray-100: oklch(0.200 0 0);
+
+  /* Red */
+  --clay-palette-red-10: oklch(0.964 0.014 17.6);
+  --clay-palette-red-20: oklch(0.904 0.042 17.8);
+  --clay-palette-red-30: oklch(0.820 0.075 18.2);
+  --clay-palette-red-40: oklch(0.714 0.113 18.9);
+  --clay-palette-red-50: oklch(0.609 0.155 20.1);
+  --clay-palette-red-60: oklch(0.497 0.165 21.7);
+  --clay-palette-red-70: oklch(0.390 0.139 22.4);
+  --clay-palette-red-80: oklch(0.299 0.107 22.1);
+  --clay-palette-red-90: oklch(0.220 0.079 21.3);
+  --clay-palette-red-100: oklch(0.148 0.048 18.6);
+
+  /* Blue */
+  --clay-palette-blue-10: oklch(0.965 0.022 245.1);
+  --clay-palette-blue-20: oklch(0.909 0.050 244.8);
+  --clay-palette-blue-30: oklch(0.827 0.086 244.2);
+  --clay-palette-blue-40: oklch(0.731 0.119 244.6);
+  --clay-palette-blue-50: oklch(0.631 0.155 253.5);
+  --clay-palette-blue-60: oklch(0.514 0.214 261.2);
+  --clay-palette-blue-70: oklch(0.411 0.188 263.9);
+  --clay-palette-blue-80: oklch(0.323 0.153 264.7);
+  --clay-palette-blue-90: oklch(0.237 0.111 264.9);
+  --clay-palette-blue-100: oklch(0.162 0.071 265.1);
+
+  /* Orange */
+  --clay-palette-orange-10: oklch(0.965 0.022 60.2);
+  --clay-palette-orange-20: oklch(0.899 0.059 55.8);
+  --clay-palette-orange-30: oklch(0.816 0.103 51.3);
+  --clay-palette-orange-40: oklch(0.709 0.152 45.2);
+  --clay-palette-orange-50: oklch(0.613 0.163 40.1);
+  --clay-palette-orange-60: oklch(0.500 0.137 38.4);
+  --clay-palette-orange-70: oklch(0.392 0.107 37.6);
+  --clay-palette-orange-80: oklch(0.298 0.077 36.9);
+  --clay-palette-orange-90: oklch(0.219 0.053 35.8);
+  --clay-palette-orange-100: oklch(0.146 0.033 34.7);
+
+  /* Yellow */
+  --clay-palette-yellow-10: oklch(0.963 0.045 98.3);
+  --clay-palette-yellow-20: oklch(0.893 0.125 93.8);
+  --clay-palette-yellow-30: oklch(0.829 0.159 88.5);
+  --clay-palette-yellow-40: oklch(0.714 0.148 80.2);
+  --clay-palette-yellow-50: oklch(0.613 0.131 74.8);
+  --clay-palette-yellow-60: oklch(0.503 0.107 69.4);
+  --clay-palette-yellow-70: oklch(0.392 0.082 64.1);
+  --clay-palette-yellow-80: oklch(0.297 0.059 58.3);
+  --clay-palette-yellow-90: oklch(0.217 0.040 53.2);
+  --clay-palette-yellow-100: oklch(0.146 0.024 47.8);
+
+  /* Green */
+  --clay-palette-green-10: oklch(0.963 0.056 155.4);
+  --clay-palette-green-20: oklch(0.907 0.104 152.7);
+  --clay-palette-green-30: oklch(0.832 0.139 148.9);
+  --clay-palette-green-40: oklch(0.733 0.152 147.2);
+  --clay-palette-green-50: oklch(0.625 0.143 146.1);
+  --clay-palette-green-60: oklch(0.516 0.119 145.3);
+  --clay-palette-green-70: oklch(0.407 0.095 145.1);
+  --clay-palette-green-80: oklch(0.302 0.068 145.0);
+  --clay-palette-green-90: oklch(0.218 0.046 144.9);
+  --clay-palette-green-100: oklch(0.146 0.027 145.2);
+
+  /* Teal */
+  --clay-palette-teal-10: oklch(0.963 0.052 191.4);
+  --clay-palette-teal-20: oklch(0.904 0.090 189.7);
+  --clay-palette-teal-30: oklch(0.827 0.122 188.1);
+  --clay-palette-teal-40: oklch(0.727 0.122 188.5);
+  --clay-palette-teal-50: oklch(0.620 0.104 188.9);
+  --clay-palette-teal-60: oklch(0.510 0.085 189.4);
+  --clay-palette-teal-70: oklch(0.402 0.066 189.8);
+  --clay-palette-teal-80: oklch(0.304 0.047 193.1);
+  --clay-palette-teal-90: oklch(0.220 0.032 198.4);
+  --clay-palette-teal-100: oklch(0.148 0.019 200.7);
+
+  /* Purple */
+  --clay-palette-purple-10: oklch(0.964 0.024 308.4);
+  --clay-palette-purple-20: oklch(0.903 0.060 307.9);
+  --clay-palette-purple-30: oklch(0.822 0.103 306.8);
+  --clay-palette-purple-40: oklch(0.729 0.143 305.4);
+  --clay-palette-purple-50: oklch(0.625 0.177 301.8);
+  --clay-palette-purple-60: oklch(0.513 0.205 296.7);
+  --clay-palette-purple-70: oklch(0.404 0.174 291.9);
+  --clay-palette-purple-80: oklch(0.309 0.133 289.4);
+  --clay-palette-purple-90: oklch(0.223 0.093 288.1);
+  --clay-palette-purple-100: oklch(0.148 0.054 286.7);
+
+}

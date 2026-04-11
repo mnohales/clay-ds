@@ -1,0 +1,7 @@
+:root {
+  --clay-border-width: 1px;
+  --clay-border-width-strong: 2px;
+  --clay-border-style-solid: solid;
+  --clay-border-style-dashed: dashed;
+  --clay-border-style-dotted: dotted;
+}

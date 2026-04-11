@@ -1,0 +1,38 @@
+/* =============================================================================
+   CLAY DS — Primitives / Grid
+   Generado desde: primitives/grid (Google Sheets)
+   Sin modos — valores universales. Los tokens cambian por breakpoint.
+   ============================================================================= */
+
+:root {
+  --clay-grid-columns: 4;
+  --clay-grid-gutter:  16px;
+}
+
+@media (min-width: 600px) {
+  :root {
+    --clay-grid-columns: 8;
+    --clay-grid-gutter:  24px;
+  }
+}
+
+@media (min-width: 1194px) {
+  :root {
+    --clay-grid-columns: 12;
+    --clay-grid-gutter:  24px;
+  }
+}
+
+@media (min-width: 1440px) {
+  :root {
+    --clay-grid-columns: 12;
+    --clay-grid-gutter:  32px;
+  }
+}
+
+@media (min-width: 2560px) {
+  :root {
+    --clay-grid-columns: 12;
+    --clay-grid-gutter:  32px;
+  }
+}

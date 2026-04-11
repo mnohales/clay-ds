@@ -1,0 +1,19 @@
+/* =============================================================================
+   CLAY DS — Primitives / Border
+   Generado desde: primitives/border (Google Sheets)
+   Escala global. Sin modos — valores universales.
+   Complementa los tokens semánticos de color border.
+   ============================================================================= */
+
+:root {
+
+  /* Border width */
+  --clay-border-width:        1px;
+  --clay-border-width-strong: 2px;
+
+  /* Border style */
+  --clay-border-style-solid:  solid;
+  --clay-border-style-dashed: dashed;
+  --clay-border-style-dotted: dotted;
+
+}

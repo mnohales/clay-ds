@@ -1,0 +1,81 @@
+/* =============================================================================
+   CLAY DS — Semantics / Font
+   Generado desde: semantics/font (Google Sheets)
+   Composite tokens. Sin modos — valores universales.
+   El comportamiento fluido es heredado de los primitivos clay-font-size-* vía clamp().
+   Uso: font shorthand no disponible como custom property — aplicar propiedades individuales.
+   ============================================================================= */
+
+:root {
+
+  /* helper — input labels, captions, hints, helper messages */
+  --clay-font-helper-family:         var(--clay-font-family-sans);
+  --clay-font-helper-size:           var(--clay-font-size-01);
+  --clay-font-helper-weight:         var(--clay-font-weight-semibold);
+  --clay-font-helper-line-height:    var(--clay-line-height-snug);
+  --clay-font-helper-letter-spacing: var(--clay-letter-spacing-wide);
+
+  /* code — snippets, inline code, data values */
+  --clay-font-code-family:         var(--clay-font-family-mono);
+  --clay-font-code-size:           var(--clay-font-size-02);
+  --clay-font-code-weight:         var(--clay-font-weight-regular);
+  --clay-font-code-line-height:    var(--clay-line-height-relaxed);
+  --clay-font-code-letter-spacing: var(--clay-letter-spacing-normal);
+
+  /* body-s — supporting content, footnotes, dense UI contexts */
+  --clay-font-body-s-family:         var(--clay-font-family-sans);
+  --clay-font-body-s-size:           var(--clay-font-size-02);
+  --clay-font-body-s-weight:         var(--clay-font-weight-regular);
+  --clay-font-body-s-line-height:    var(--clay-line-height-normal);
+  --clay-font-body-s-letter-spacing: var(--clay-letter-spacing-normal);
+
+  /* body — default body text */
+  --clay-font-body-family:         var(--clay-font-family-sans);
+  --clay-font-body-size:           var(--clay-font-size-03);
+  --clay-font-body-weight:         var(--clay-font-weight-regular);
+  --clay-font-body-line-height:    var(--clay-line-height-normal);
+  --clay-font-body-letter-spacing: var(--clay-letter-spacing-normal);
+
+  /* body-l — lead text, introductory paragraphs */
+  --clay-font-body-l-family:         var(--clay-font-family-sans);
+  --clay-font-body-l-size:           var(--clay-font-size-04);
+  --clay-font-body-l-weight:         var(--clay-font-weight-regular);
+  --clay-font-body-l-line-height:    var(--clay-line-height-normal);
+  --clay-font-body-l-letter-spacing: var(--clay-letter-spacing-normal);
+
+  /* heading-s — card titles, section labels, tertiary hierarchy */
+  --clay-font-heading-s-family:         var(--clay-font-family-sans);
+  --clay-font-heading-s-size:           var(--clay-font-size-04);
+  --clay-font-heading-s-weight:         var(--clay-font-weight-semibold);
+  --clay-font-heading-s-line-height:    var(--clay-line-height-snug);
+  --clay-font-heading-s-letter-spacing: var(--clay-letter-spacing-normal);
+
+  /* heading-m — page subsections, secondary hierarchy */
+  --clay-font-heading-m-family:         var(--clay-font-family-sans);
+  --clay-font-heading-m-size:           var(--clay-font-size-05);
+  --clay-font-heading-m-weight:         var(--clay-font-weight-semibold);
+  --clay-font-heading-m-line-height:    var(--clay-line-height-snug);
+  --clay-font-heading-m-letter-spacing: var(--clay-letter-spacing-tight);
+
+  /* heading-l — primary page sections */
+  --clay-font-heading-l-family:         var(--clay-font-family-sans);
+  --clay-font-heading-l-size:           var(--clay-font-size-06);
+  --clay-font-heading-l-weight:         var(--clay-font-weight-semibold);
+  --clay-font-heading-l-line-height:    var(--clay-line-height-tight);
+  --clay-font-heading-l-letter-spacing: var(--clay-letter-spacing-tight);
+
+  /* display-s — hero sections, prominent headings */
+  --clay-font-display-s-family:         var(--clay-font-family-sans);
+  --clay-font-display-s-size:           var(--clay-font-size-07);
+  --clay-font-display-s-weight:         var(--clay-font-weight-semibold);
+  --clay-font-display-s-line-height:    var(--clay-line-height-tight);
+  --clay-font-display-s-letter-spacing: var(--clay-letter-spacing-tight);
+
+  /* display-l — hero headlines, high-impact typographic moments */
+  --clay-font-display-l-family:         var(--clay-font-family-sans);
+  --clay-font-display-l-size:           var(--clay-font-size-10);
+  --clay-font-display-l-weight:         var(--clay-font-weight-semibold);
+  --clay-font-display-l-line-height:    var(--clay-line-height-tight);
+  --clay-font-display-l-letter-spacing: var(--clay-letter-spacing-tight);
+
+}

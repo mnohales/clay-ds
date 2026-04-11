@@ -1,0 +1,62 @@
+:root {
+  --clay-font-helper-family:         var(--clay-font-family-sans);
+  --clay-font-helper-size:           var(--clay-font-size-01);
+  --clay-font-helper-weight:         var(--clay-font-weight-semibold);
+  --clay-font-helper-line-height:    var(--clay-line-height-snug);
+  --clay-font-helper-letter-spacing: var(--clay-letter-spacing-wide);
+
+  --clay-font-code-family:         var(--clay-font-family-mono);
+  --clay-font-code-size:           var(--clay-font-size-02);
+  --clay-font-code-weight:         var(--clay-font-weight-regular);
+  --clay-font-code-line-height:    var(--clay-line-height-relaxed);
+  --clay-font-code-letter-spacing: var(--clay-letter-spacing-normal);
+
+  --clay-font-body-s-family:         var(--clay-font-family-sans);
+  --clay-font-body-s-size:           var(--clay-font-size-02);
+  --clay-font-body-s-weight:         var(--clay-font-weight-regular);
+  --clay-font-body-s-line-height:    var(--clay-line-height-normal);
+  --clay-font-body-s-letter-spacing: var(--clay-letter-spacing-normal);
+
+  --clay-font-body-family:         var(--clay-font-family-sans);
+  --clay-font-body-size:           var(--clay-font-size-03);
+  --clay-font-body-weight:         var(--clay-font-weight-regular);
+  --clay-font-body-line-height:    var(--clay-line-height-normal);
+  --clay-font-body-letter-spacing: var(--clay-letter-spacing-normal);
+
+  --clay-font-body-l-family:         var(--clay-font-family-sans);
+  --clay-font-body-l-size:           var(--clay-font-size-04);
+  --clay-font-body-l-weight:         var(--clay-font-weight-regular);
+  --clay-font-body-l-line-height:    var(--clay-line-height-normal);
+  --clay-font-body-l-letter-spacing: var(--clay-letter-spacing-normal);
+
+  --clay-font-heading-s-family:         var(--clay-font-family-sans);
+  --clay-font-heading-s-size:           var(--clay-font-size-04);
+  --clay-font-heading-s-weight:         var(--clay-font-weight-semibold);
+  --clay-font-heading-s-line-height:    var(--clay-line-height-snug);
+  --clay-font-heading-s-letter-spacing: var(--clay-letter-spacing-normal);
+
+  --clay-font-heading-m-family:         var(--clay-font-family-sans);
+  --clay-font-heading-m-size:           var(--clay-font-size-05);
+  --clay-font-heading-m-weight:         var(--clay-font-weight-semibold);
+  --clay-font-heading-m-line-height:    var(--clay-line-height-snug);
+  --clay-font-heading-m-letter-spacing: var(--clay-letter-spacing-tight);
+
+  --clay-font-heading-l-family:         var(--clay-font-family-sans);
+  --clay-font-heading-l-size:           var(--clay-font-size-06);
+  --clay-font-heading-l-weight:         var(--clay-font-weight-semibold);
+  --clay-font-heading-l-line-height:    var(--clay-line-height-tight);
+  --clay-font-heading-l-letter-spacing: var(--clay-letter-spacing-tight);
+
+  --clay-font-display-s-family:         var(--clay-font-family-sans);
+  --clay-font-display-s-size:           var(--clay-font-size-07);
+  --clay-font-display-s-weight:         var(--clay-font-weight-semibold);
+  --clay-font-display-s-line-height:    var(--clay-line-height-tight);
+  --clay-font-display-s-letter-spacing: var(--clay-letter-spacing-tight);
+
+  --clay-font-display-l-family:         var(--clay-font-family-sans);
+  --clay-font-display-l-size:           var(--clay-font-size-10);
+  --clay-font-display-l-weight:         var(--clay-font-weight-semibold);
+  --clay-font-display-l-line-height:    var(--clay-line-height-tight);
+  --clay-font-display-l-letter-spacing: var(--clay-letter-spacing-tight);
+
+}

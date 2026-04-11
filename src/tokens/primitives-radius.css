@@ -1,0 +1,16 @@
+/* =============================================================================
+   CLAY DS — Primitives / Radius
+   Generado desde: primitives/radius (Google Sheets)
+   Escala global. Sin modos — valores universales.
+   ============================================================================= */
+
+:root {
+
+  --clay-radius-none: 0px;
+  --clay-radius-sm:   2px;
+  --clay-radius-md:   4px;
+  --clay-radius-lg:   8px;
+  --clay-radius-xl:   16px;
+  --clay-radius-full: 9999px;
+
+}

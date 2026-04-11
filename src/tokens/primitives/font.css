@@ -1,0 +1,41 @@
+:root {
+  --clay-font-family-sans: 'Geist Sans', system-ui, sans-serif;
+  --clay-font-family-serif: 'DM Serif Display', Georgia, serif;
+  --clay-font-family-mono: 'Geist Mono', monospace;
+
+  --clay-font-size-10: clamp(5rem, 1.43vw + 4.714rem, 6rem);
+  --clay-font-size-01: 0.75rem;
+  --clay-font-size-02: 0.875rem;
+  --clay-font-size-03: clamp(1rem, 0.18vw + 0.964rem, 1.125rem);
+  --clay-font-size-04: clamp(1.25rem, 0.18vw + 1.214rem, 1.375rem);
+  --clay-font-size-05: clamp(1.5rem, 0.36vw + 1.429rem, 1.75rem);
+  --clay-font-size-06: clamp(2rem, 0.36vw + 1.929rem, 2.25rem);
+  --clay-font-size-07: clamp(2.5rem, 0.71vw + 2.357rem, 3rem);
+  --clay-font-size-08: clamp(3rem, 0.71vw + 2.857rem, 3.5rem);
+  --clay-font-size-09: clamp(4rem, 0.71vw + 3.857rem, 4.5rem);
+
+  --clay-font-weight-light: 300;
+  --clay-font-weight-regular: 400;
+  --clay-font-weight-semibold: 600;
+
+  --clay-line-height-tight: 1.1;
+  --clay-line-height-snug: 1.25;
+  --clay-line-height-normal: 1.5;
+  --clay-line-height-relaxed: 1.75;
+
+  --clay-letter-spacing-tight: -0.02em;
+  --clay-letter-spacing-normal: 0em;
+  --clay-letter-spacing-wide: 0.04em;
+  --clay-letter-spacing-wider: 0.08em;
+}
+
+[data-layout="fluid"] {
+  --clay-font-size-10: clamp(5rem, 1.07vw + 4.786rem, 6.5rem);
+  --clay-font-size-03: clamp(1rem, 0.18vw + 0.964rem, 1.25rem);
+  --clay-font-size-04: clamp(1.25rem, 0.18vw + 1.214rem, 1.5rem);
+  --clay-font-size-05: clamp(1.5rem, 0.36vw + 1.429rem, 2rem);
+  --clay-font-size-06: clamp(2rem, 0.36vw + 1.929rem, 2.5rem);
+  --clay-font-size-07: clamp(2.5rem, 0.71vw + 2.357rem, 3.5rem);
+  --clay-font-size-08: clamp(3rem, 0.71vw + 2.857rem, 4rem);
+  --clay-font-size-09: clamp(4rem, 0.71vw + 3.857rem, 5rem);
+}
