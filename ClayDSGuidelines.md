@@ -759,24 +759,58 @@ Pendiente de revisar y redefinir. Los tokens actuales referencian semánticos de
 
 ## Token Playground
 
-Archivo `playground.html` en la raíz del repositorio (`C:\Users\miken\clay-ds\playground.html`). Se abre con doble clic en el navegador, sin servidor ni terminal.
+El Playground React está en `src/playground/` y es accesible en `/pg` via `npm run dev`. El antiguo `playground.html` se conserva en la raíz como referencia.
 
-### Estado actual (sesión abril 2026)
+### Arquitectura
 
-**Construido y funcional:**
-- Layout con header oscuro fijo (controles de modo y layout), sidebar oscuro fijo con navegación vertical, y área de contenido reactiva al modo activo. Header y sidebar usan tokens Clay DS (`clay-palette-coolgray-100` y `clay-palette-coolgray-90`).
-- Seis secciones navegables: Color, Typography, Spacing, Radius, Border, Grid.
-- Sección Color con dos columnas: Buttons, Form inputs, Alerts, Badges, Text hierarchy, Links, Layers, Brand layers, Icons (con SVG paths de Carbon embebidos), Accent/chart.
-- WCAG inline siempre visible bajo cada elemento — sin necesidad de clic. Se recalcula automáticamente al cambiar de modo.
-- Cálculo WCAG basado en mapa hex de primitivos embebido en JS (no depende de `getComputedStyle` ni de OKLCH). Los ratios son correctos.
-- Tabla de primitivos de color con swatch, token, OKLCH, hex y RGB.
+- **Router**: React Router v7. `/pg/*` monta el Playground. Ruta index redirige a `/pg/color`.
+- **Layout**: `src/playground/layout/PlaygroundLayout.jsx` — header oscuro fijo con controles de modo (scheme/light/dark) y layout (fixed/fluid), sidebar con navegación vertical, área de contenido reactiva.
+- **Modo y layout**: Se aplican como atributos `data-mode` y `data-layout` en `document.documentElement`. Los tokens CSS responden automáticamente via `:root[data-mode="dark"]` etc.
+- **Token overrides**: `src/playground/store/tokenOverrides.js` — store en memoria con `setOverride`, `getOverrides`, `hasOverrides`, `exportPatch` (descarga `tokens-patch.json`). Botón "Export changes" en el header, activo solo cuando hay overrides.
 
-**Pendiente de refinar en el Playground:**
-- Revisar que todos los pares WCAG tienen sentido desde la perspectiva de un UI designer — pueden faltar o sobrar combinaciones.
+### Secciones migradas y funcionales (abril 2026)
+
+**Color** (`/pg/color`)
+- Bloques interactivos: Buttons, Form inputs, Alerts, Badges, Text hierarchy, Links, Layers, Brand layers, Icons (SVG Carbon embebidos), Accent/chart palette.
+- WCAG inline siempre visible, recalculado automáticamente al cambiar de modo.
+- Cálculo basado en mapa hex de primitivos en JS (no depende de `getComputedStyle`).
+- Tabla de primitivos con swatch, token, OKLCH, hex y RGB.
+
+**Typography** (`/pg/typography`)
+- Tres tabs: Specimen (jerarquía completa + escala + familias), Clamp Explorer (slider 320–2560 px con cálculo de `clamp()` en JS), Brand Mood (composición tipográfica en contexto real).
+
+**Spacing** (`/pg/spacing`)
+- Cuadrados proporcionales: `width = height = valor en px`. Comunica área mejor que barras. `clay-spacing-00` se muestra como 1×1 px.
+
+**Radius** (`/pg/radius`)
+- 6 tokens (none/sm/md/lg/xl/full). Cada token muestra cuatro ejemplos en contexto: card (120×80), button, badge, input.
+
+**Grid** (`/pg/grid`)
+- ResizeObserver sobre el elemento `<section>` — breakpoint basado en el ancho real del área de contenido, no del viewport.
+- MutationObserver sobre `document.documentElement` para detectar cambios de layout (fixed/fluid).
+- Indicador en tiempo real: breakpoint badge + layout badge + columnas + gutter + ancho.
+- Tabla de breakpoints con fila activa destacada. Tabla de tokens de layout con valores por breakpoint.
+
+**BrandMood** (`/pg/brand-mood`)
+- Hero block con `background-brand`, badge accent-blue-subtle, heading display-s, body-l al 70% de opacidad, botón ghost inverse.
+- Grid 2 columnas: Card (layer-01, border-subtle, radius-lg) + Feature list con checkmark SVG (background-neutral-subtle).
+- Fila de accent badges: 7 colores (teal, purple, red, yellow, orange, green, blue) con swatch dot.
+
+### Tokens de layout
+
+Definidos en `tokens.json` → `semantics.layout` y generados en `src/tokens/semantics/layout.css`:
+
+| Token | mobile | tablet | desktop-m | desktop-l | desktop-xl |
+|---|---|---|---|---|---|
+| `clay-layout-fluid-margin` | spacing-04 | spacing-04 | spacing-05 | spacing-05 | spacing-06 |
+| `clay-layout-fixed-margin` | spacing-04 | spacing-04 | spacing-05 | auto | auto |
+| `clay-layout-fixed-max-width` | — | — | — | 1392px | 1392px |
+
+### Pendiente
+
+- Revisar pares WCAG — pueden faltar o sobrar combinaciones.
 - Añadir sección de overlay tokens.
-- Adaptar secciones Typography, Spacing, Radius, Border y Grid al nuevo layout (actualmente funcionan pero no están tan pulidas como Color).
 - Definir y añadir tokens de componente button y tag cuando estén listos.
-- Considerar añadir soporte para futuros componentes.
 
 ### Flujo de actualización
 
